@@ -1,0 +1,42 @@
+{
+  "Name": "Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Franziska Klein",
+    "Michael Lührs",
+    "Stefanie Topp",
+    "Stefan Debener",
+    "Karsten Witt",
+    "Cornelia Kranczioch"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.57782/br9yse",
+    "https://dare.uol.de/citation?persistentId=doi:10.57782/BR9YSE",
+    "https://doi.org/10.1038/s41531-026-01321-y"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "8f018278cb",
+      "Description": "De-identified BIDS-NIRS (SNIRF) conversion of DARE Oldenburg release 10.57782/br9yse (Version 1.1); conversion scripts are not part of this dataset."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.57782/br9yse",
+      "URL": "https://dare.uol.de/citation?persistentId=doi:10.57782/BR9YSE",
+      "Version": "1.1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the DARE Oldenburg data release (Klein et al., 2026, Version 1.1, https://doi.org/10.57782/br9yse) and the associated paper (Klein et al., 2026, npj Parkinson's Disease, https://doi.org/10.1038/s41531-026-01321-y).",
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki and received approval from the Medical Ethics Committee of the University of Oldenburg (approval numbers: 2017-139 and 2020-121)"
+  ],
+  "Funding": [
+    "School of Medicine and Healthcare Sciences, University of Oldenburg, (2017-2020)",
+    "Bundesministerium für Bildung und Forschung, 01IS22085E"
+  ],
+  "Version": "1.0.16"
+}

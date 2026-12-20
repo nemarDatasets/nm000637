@@ -1,0 +1,94 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults",
+  "description": "This dataset contains fNIRS recordings from 54 participants: 18 individuals with Parkinson's disease and 36 healthy older adults. Participants completed four sessions of kinesthetic motor-imagery training targeting the supplementary motor area. Two groups received fNIRS-guided neurofeedback (one Parkinson's disease, one healthy) and a healthy control group performed motor imagery without feedback. The data are in BIDS-NIRS (SNIRF) format and include pre-training, neurofeedback and post-training runs, event tables, optode positions and a montage derivative.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) with 8 sources, 8 detectors and short-distance channels. The cap covered bilateral primary motor cortex and the supplementary motor area. Acquisition ran at 10.1725 Hz, and the upstream authors downsampled the data to 5 Hz. Auxiliary EMG and IMU streams are embedded in the SNIRF files. Each participant completed four sessions with pre-training, neurofeedback and post-training runs of kinesthetic motor imagery blocks.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "authors": {
+    "Franziska Klein": {},
+    "Michael Lührs": {
+      "orcid": "0000-0002-5888-0843"
+    },
+    "Stefanie Topp": {},
+    "Stefan Debener": {},
+    "Karsten Witt": {},
+    "Cornelia Kranczioch": {}
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "supplementary motor area"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "healthy older adults"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57782/br9yse",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41531-026-01321-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000637",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000637",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg, (2017-2020)"
+    },
+    {
+      "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg"
+    },
+    {
+      "funder_name": "Bundesministerium für Bildung und Forschung",
+      "award_number": "01IS22085E"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "1.82 GB (1464 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "42463f52091470edf674fd83fa85923b94ffb19de1a1ccccb98d38fe94f71d30"
+}

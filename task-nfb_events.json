@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Event onset relative to the start of the SNIRF time vector.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Task block condition copied from the upstream DARE BIDS events.tsv files.",
+    "Levels": {
+      "MI": "Kinesthetic motor imagery task block (bilateral hand/finger movement imagery)",
+      "Break": "Rest / break interval between motor imagery blocks"
+    }
+  },
+  "value": {
+    "Description": "Stimulus marker value stored in the SNIRF stim group."
+  }
+}

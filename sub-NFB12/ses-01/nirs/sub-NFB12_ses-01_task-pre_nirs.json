@@ -1,0 +1,12 @@
+{
+  "TaskName": "pre",
+  "SamplingFrequency": 5.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 452.8,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": "montage according to the 10-20 system, with reference to Cz, over bilateral primary motor cortex (M1), supplementary motor area (SMA) (see README)"
+}

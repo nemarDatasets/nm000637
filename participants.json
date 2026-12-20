@@ -1,0 +1,30 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant label preserved from the upstream DARE Oldenburg BIDS release (sub-NFB*, sub-noNFB*, sub-PD*)."
+  },
+  "age": {
+    "Description": "Participant age in years as reported in the upstream participants.tsv table.",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Participant biological sex as reported in the upstream participants.tsv table.",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "group": {
+    "Description": "Experimental group (18 participants per group).",
+    "Levels": {
+      "PD": "Individuals with Parkinson's disease receiving SMA fNIRS neurofeedback training (PD-NFB in Klein et al., 2026)",
+      "NFB": "Healthy older adults receiving SMA fNIRS neurofeedback training",
+      "noNFB": "Healthy older adults performing motor imagery without neurofeedback"
+    }
+  },
+  "handedness": {
+    "Description": "Participant handedness mapped from the upstream DARE participants.tsv 'hand' column.",
+    "Levels": {
+      "R": "right-handed"
+    }
+  }
+}

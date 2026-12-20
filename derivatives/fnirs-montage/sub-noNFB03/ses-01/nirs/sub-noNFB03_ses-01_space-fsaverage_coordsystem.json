@@ -1,0 +1,44 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T4: heuristic: undocumented frame kept as is (RMS distance to the nearest standard_1005 position 5.38 mm, centred isotropic fit 28.74 mm)",
+  "ProvenanceTier": "T4",
+  "Heuristic": true,
+  "MontageID": "mc691bdfe92f0b315",
+  "MontageChannels": "montages/mc691bdfe92f0b315_channels.tsv",
+  "RecordingsDescribed": 2,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-noNFB03/ses-01/nirs/sub-noNFB03_ses-01_optodes.tsv",
+  "SourceCoordsystemFile": "sub-noNFB03/ses-01/nirs/sub-noNFB03_ses-01_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-noNFB08/ses-04/nirs/sub-noNFB08_ses-04_task-nfb_nirs.snirf",
+  "TransformNativeMmToFsaverageMm": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "FitRMSmm": 5.38,
+  "GeneratedBy": "geomd0_v4"
+}
