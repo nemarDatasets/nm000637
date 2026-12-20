@@ -32,7 +32,7 @@ The study investigated supplementary motor area (SMA) fNIRS-guided kinesthetic m
 ## Privacy De-identification, Included Derivatives, and Omitted Redundant Copies
 
 - **Header de-identification:** Across all 324 BIDS SNIRF files, `/nirs/metaDataTags/MeasurementDate` was coarsened to `YYYY-MM-01` (first day of the recording month), `SubjectID` was set to the BIDS participant label, and non-technical tags were dropped while keeping signal, time, probe, stimulus, and auxiliary arrays byte-identical to the DARE v1.1 SNIRF arrays.
-- **Redundant source mirror omitted (addressing prior review):** Earlier private revisions retained a duplicate 2,272-file redundant native source directory mirror of the upstream DARE tree (whose native `.snirf` headers and scan tables carried uncoarsened acquisition dates), the earlier source subject-mapping table, and internal internal conversion scripts scripts. Those redundant native copies and scripts are omitted from this release while retaining the de-identified BIDS recordings and pinned upstream DOI `10.57782/br9yse` (Version `1.1`).
+- **Redundant source mirror omitted (addressing prior review):** Earlier revisions retained a duplicate 2,272-file native source directory mirror of the upstream DARE tree (whose native `.snirf` headers and scan tables carried uncoarsened acquisition dates), the earlier source subject-mapping table, and conversion scripts. Those redundant native copies and scripts are omitted from this release while retaining the de-identified BIDS recordings and pinned upstream DOI `10.57782/br9yse` (Version `1.1`).
 - `derivatives/fnirs-montage/`: BIDS montage derivative (`439` JSON/TSV/Markdown files) providing fsaverage-projected optode/channel montage tables.
 - `derivatives/neuralreport/`: 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) generated during NEMAR curation under CC-BY-4.0.
 ## Ethics, Licence, and Funding
@@ -44,7 +44,8 @@ The study investigated supplementary motor area (SMA) fNIRS-guided kinesthetic m
 
 ## Directory layout
 
-- `sub-NFB01/` .. `sub-noNFB19/` (`54` subjects): BIDS subject directories holding recording files, sidecar JSONs, channels, events, and montage tables.
-- `participants.tsv`, `participants.json`: Participant metadata for all `54` subjects.
-- `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
-- `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
+- Root files: `.bidsignore`, `.gitattributes`, `.gitignore`, `CHANGES`, `LICENSE`, `README.md`, `dataset_description.json`, `participants.tsv`, `participants.json`, `task-pre_events.json`, `task-nfb_events.json`, and `task-post_events.json`; `.nemar/metadata.json` stores repository metadata.
+- Raw subject directories (`54`): `sub-NFB01`–`sub-NFB14`, `sub-NFB16`, `sub-NFB19`, `sub-NFB21`, `sub-NFB22`; `sub-PD01`, `sub-PD02`, `sub-PD04`–`sub-PD06`, `sub-PD08`, `sub-PD09`, `sub-PD12`–`sub-PD22`; and `sub-noNFB01`–`sub-noNFB15`, `sub-noNFB17`–`sub-noNFB19`. Each has `ses-01`, `ses-02`, `ses-03`, and `ses-04`, each containing `nirs/`.
+- Each raw `nirs/` directory contains one shared `*_coordsystem.json` and `*_optodes.tsv`, plus for each applicable task (`task-pre` and `task-nfb` in `ses-01`; `task-nfb` in `ses-02` and `ses-03`; `task-nfb` and `task-post` in `ses-04`) the matching `*_channels.tsv`, `*_events.tsv`, `*_nirs.json`, and `*_nirs.snirf` files.
+- `derivatives/fnirs-montage/`: `README.md`, `dataset_description.json`, `montage_recordings.tsv`, `montages.tsv`, `montages/channels.json`, `montages/mc691bdfe92f0b315_channels.tsv`, `montages/mc691bdfe92f0b315_optodes.tsv`, and one `sub-*/ses-*/nirs/` directory per raw recording session containing `*_coordsystem.json` and `*_optodes.tsv`.
+- `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.

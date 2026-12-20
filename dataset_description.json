@@ -18,9 +18,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion",
       "Version": "8f018278cb",
-      "Description": "De-identified BIDS-NIRS (SNIRF) conversion of DARE Oldenburg release 10.57782/br9yse (Version 1.1); conversion scripts are not part of this dataset."
+      "Description": "De-identified BIDS-NIRS (SNIRF) conversion of DARE Oldenburg release 10.57782/br9yse (Version 1.1)."
     }
   ],
   "SourceDatasets": [
@@ -38,5 +38,5 @@
     "School of Medicine and Healthcare Sciences, University of Oldenburg, (2017-2020)",
     "Bundesministerium für Bildung und Forschung, 01IS22085E"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
