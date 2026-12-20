@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults",
-  "description": "This fNIRS dataset contains recordings from 54 older adults: 18 individuals with Parkinson's disease and 36 healthy participants. It covers supplementary motor area (SMA) neurofeedback training based on kinesthetic motor imagery over four sessions, with pre-training, neurofeedback and post-training runs. Two healthy groups were included, one receiving neurofeedback and one performing motor imagery without feedback. The data are provided in BIDS-NIRS (SNIRF) format with events, optode positions and a montage derivative.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) at 10.1725 Hz, with 8 sources, regular 30 mm detectors and an 8 mm short-distance detector bundle over bilateral M1 and SMA. The upstream authors downsampled the data to 5 Hz and embedded auxiliary EMG and IMU streams. Each participant completed four sessions of motor-imagery blocks alternating with breaks. Headers were de-identified for BIDS conversion with no filtering or resampling.",
+  "description": "This fNIRS dataset contains recordings from 54 participants: 18 individuals with Parkinson's disease and 36 healthy older adults. Participants took part in four sessions of supplementary motor area (SMA) kinesthetic motor-imagery training. Two groups received fNIRS-guided neurofeedback (Parkinson's disease and healthy older adults) and one healthy group performed motor imagery without feedback. Each participant has pre-training, neurofeedback, and post-training runs, stored in BIDS-NIRS (SNIRF) format with events and optode positions.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) at 10.17 Hz. Optodes were placed over bilateral primary motor cortex and SMA, with 16 regular-distance channels, short-distance channels, and auxiliary EMG/IMU streams. The SNIRF amplitude data were downsampled to 5 Hz upstream, and the BIDS conversion applied no further filtering. Each participant completed four sessions with pre, neurofeedback, and post runs of kinesthetic motor imagery blocks and breaks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1189eeab6a626db5d8e39d1408ed8ec7d52586f7bab7b127659cb275e5bfc453"
+  "source_hash": "6d5da8bd446a64c3b0ff794c5e4893fe3e3c219744ebdc3cbb91099819a561e2"
 }
