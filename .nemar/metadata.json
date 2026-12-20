@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults",
-  "description": "This BIDS-NIRS dataset contains fNIRS recordings from 54 participants: 18 individuals with Parkinson's disease and 36 healthy older adults. Participants completed four sessions of kinesthetic motor-imagery training targeting the supplementary motor area. Of the healthy older adults, 18 received neurofeedback and 18 did not. Pre-training, neurofeedback and post-training runs were recorded with a NIRx NIRSport2 system, with auxiliary EMG/IMU streams, event tables, and a montage derivative included. The data are a de-identified conversion of the DARE Oldenburg release.",
-  "methods_description": "Continuous-wave fNIRS (NIRx NIRSport2, 760 and 850 nm) was recorded over bilateral M1 and SMA with 8 sources, 8 detectors and short-distance channels, giving 48 channels per recording. Data were acquired at 10.1725 Hz and downsampled to 5 Hz upstream. Participants performed kinesthetic motor imagery across four sessions, with pre-training, neurofeedback and post-training runs.",
+  "description": "This fNIRS dataset contains recordings from 54 older adults: 18 individuals with Parkinson's disease and 36 healthy participants. It covers supplementary motor area (SMA) neurofeedback training based on kinesthetic motor imagery over four sessions, with pre-training, neurofeedback and post-training runs. Two healthy groups were included, one receiving neurofeedback and one performing motor imagery without feedback. The data are provided in BIDS-NIRS (SNIRF) format with events, optode positions and a montage derivative.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) at 10.1725 Hz, with 8 sources, regular 30 mm detectors and an 8 mm short-distance detector bundle over bilateral M1 and SMA. The upstream authors downsampled the data to 5 Hz and embedded auxiliary EMG and IMU streams. Each participant completed four sessions of motor-imagery blocks alternating with breaks. Headers were de-identified for BIDS conversion with no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "aa3ed29b3117e60e8019ae5727b0c304b3091983737d63aa31c5d9528d47bfaa"
+  "source_hash": "1189eeab6a626db5d8e39d1408ed8ec7d52586f7bab7b127659cb275e5bfc453"
 }
