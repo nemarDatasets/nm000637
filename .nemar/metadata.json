@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults",
-  "description": "This dataset contains fNIRS recordings from 54 participants: 18 individuals with Parkinson's disease and 36 healthy older adults. Participants completed four sessions of kinesthetic motor-imagery training targeting the supplementary motor area. Two groups received fNIRS-guided neurofeedback (one Parkinson's disease, one healthy) and a healthy control group performed motor imagery without feedback. The data are in BIDS-NIRS (SNIRF) format and include pre-training, neurofeedback and post-training runs, event tables, optode positions and a montage derivative.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) with 8 sources, 8 detectors and short-distance channels. The cap covered bilateral primary motor cortex and the supplementary motor area. Acquisition ran at 10.1725 Hz, and the upstream authors downsampled the data to 5 Hz. Auxiliary EMG and IMU streams are embedded in the SNIRF files. Each participant completed four sessions with pre-training, neurofeedback and post-training runs of kinesthetic motor imagery blocks.",
+  "description": "This BIDS-NIRS dataset contains fNIRS recordings from 54 participants: 18 individuals with Parkinson's disease and 36 healthy older adults. Participants completed four sessions of kinesthetic motor-imagery training targeting the supplementary motor area. Of the healthy older adults, 18 received neurofeedback and 18 did not. Pre-training, neurofeedback and post-training runs were recorded with a NIRx NIRSport2 system, with auxiliary EMG/IMU streams, event tables, and a montage derivative included. The data are a de-identified conversion of the DARE Oldenburg release.",
+  "methods_description": "Continuous-wave fNIRS (NIRx NIRSport2, 760 and 850 nm) was recorded over bilateral M1 and SMA with 8 sources, 8 detectors and short-distance channels, giving 48 channels per recording. Data were acquired at 10.1725 Hz and downsampled to 5 Hz upstream. Participants performed kinesthetic motor imagery across four sessions, with pre-training, neurofeedback and post-training runs.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,11 +67,11 @@
       "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg, (2017-2020)"
     },
     {
-      "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg"
-    },
-    {
       "funder_name": "Bundesministerium für Bildung und Forschung",
       "award_number": "01IS22085E"
+    },
+    {
+      "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg"
     }
   ],
   "resource_type_general": "Dataset",
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "42463f52091470edf674fd83fa85923b94ffb19de1a1ccccb98d38fe94f71d30"
+  "source_hash": "aa3ed29b3117e60e8019ae5727b0c304b3091983737d63aa31c5d9528d47bfaa"
 }
