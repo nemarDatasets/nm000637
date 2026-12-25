@@ -1,5 +1,5 @@
 1.0.18	2026-12-20
-	- Gate v3.0 whole-repository polish: corrected duplicated wording, documented the complete repository layout, neutralized internal provenance labels, verified the official CC-BY-4.0 LICENSE, and confirmed the BIDS metadata counts and version.
+	- metadata review whole-repository polish: corrected duplicated wording, documented the complete repository layout, neutralized internal provenance labels, verified the official CC-BY-4.0 LICENSE, and confirmed the BIDS metadata counts and version.
 
 1.0.17	2026-12-20
 	- Replaced phantom historical path references to omitted native source and conversion directories in README.md and CHANGES with plain descriptive prose, and recorded official CC-BY-4.0 LICENSE.
