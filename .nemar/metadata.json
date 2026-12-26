@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults",
-  "description": "This fNIRS dataset contains recordings from 54 participants: 18 individuals with Parkinson's disease and 36 healthy older adults. Participants took part in four sessions of supplementary motor area (SMA) kinesthetic motor-imagery training. Two groups received fNIRS-guided neurofeedback (Parkinson's disease and healthy older adults) and one healthy group performed motor imagery without feedback. Each participant has pre-training, neurofeedback, and post-training runs, stored in BIDS-NIRS (SNIRF) format with events and optode positions.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) at 10.17 Hz. Optodes were placed over bilateral primary motor cortex and SMA, with 16 regular-distance channels, short-distance channels, and auxiliary EMG/IMU streams. The SNIRF amplitude data were downsampled to 5 Hz upstream, and the BIDS conversion applied no further filtering. Each participant completed four sessions with pre, neurofeedback, and post runs of kinesthetic motor imagery blocks and breaks.",
+  "description": "This dataset contains fNIRS recordings from 54 older adults: 18 with Parkinson's disease and 36 healthy controls. Participants trained supplementary motor area (SMA) activity with kinesthetic motor-imagery neurofeedback over four sessions. Healthy participants were split into a neurofeedback group and a group doing motor imagery without feedback. Recordings cover pre-training, neurofeedback training, and post-training runs, and are stored in BIDS-NIRS (SNIRF) format with events and auxiliary EMG/IMU data.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system (760 and 850 nm) over bilateral primary motor cortex and SMA. The setup had 8 sources and 8 detectors, including a short-distance bundle, giving 48 channels. The upstream authors downsampled the data from 10.17 Hz to 5 Hz and embedded auxiliary EMG and IMU streams. Each participant completed four sessions, with pre-training, neurofeedback and post-training tasks containing kinesthetic motor-imagery blocks and breaks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
     },
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+      "term": "Parkinson's disease"
     },
     {
       "term": "supplementary motor area"
@@ -67,11 +65,11 @@
       "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg, (2017-2020)"
     },
     {
-      "funder_name": "Bundesministerium für Bildung und Forschung",
-      "award_number": "01IS22085E"
+      "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg"
     },
     {
-      "funder_name": "School of Medicine and Healthcare Sciences, University of Oldenburg"
+      "funder_name": "Bundesministerium für Bildung und Forschung",
+      "award_number": "01IS22085E"
     }
   ],
   "resource_type_general": "Dataset",
@@ -80,7 +78,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.82 GB (1464 files)"
+    "919 MB (325 files)"
   ],
   "formats": [
     ".html",
@@ -90,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6d5da8bd446a64c3b0ff794c5e4893fe3e3c219744ebdc3cbb91099819a561e2"
+  "source_hash": "34c1eaea7e37a0516a7d7f61b124514afda37e156887f9fb75dda15a2d4ec4f1"
 }
