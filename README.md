@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000637-blue)](https://doi.org/10.82901/nemar.nm000637)
+
 # Exploring fNIRS-guided neurofeedback for supplementary motor area training in Parkinson’s Disease and healthy older adults
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41531--026--01321--y-blue)](https://doi.org/10.1038/s41531-026-01321-y)
